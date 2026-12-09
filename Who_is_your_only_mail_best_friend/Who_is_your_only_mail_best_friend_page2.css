@@ -1,0 +1,145 @@
+* {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 50px;
+            background-image: url("assats/bg2.jpg");
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+        }
+
+        .img {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            padding: 20px;
+        }
+
+        .img #shy1 {
+            height: auto;
+            width: 200px;
+            max-width: 100%;
+            border-radius: 16px;          /* optional – softens the look */
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);  /* subtle depth */
+        }
+        .question {
+            text-align: center;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+        }
+
+        /* ===== Name input container ===== */
+.Name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 25px 0;
+    padding: 0 15px;
+}
+
+/* ===== The input field itself ===== */
+.Name input[type="text"] {
+    width: 100%;
+    max-width: 320px;
+    padding: 12px 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: #4a4a4a;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid #f9a8d4;          /* soft pink border */
+    border-radius: 30px;                 /* pill shape */
+    outline: none;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(236, 72, 153, 0.15);
+    transition: border-color 0.25s ease,
+                box-shadow 0.25s ease,
+                transform 0.15s ease;
+}
+
+/* ===== Placeholder styling ===== */
+.Name input[type="text"]::placeholder {
+    color: #d48aa8;
+    font-style: italic;
+    opacity: 1;
+}
+
+/* ===== Hover state ===== */
+.Name input[type="text"]:hover {
+    border-color: #ec4899;
+    box-shadow: 0 4px 16px rgba(236, 72, 153, 0.25);
+}
+
+/* ===== Focus state ===== */
+.Name input[type="text"]:focus {
+    border-color: #db2777;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.2);
+    transform: translateY(-1px);
+}                                                
+.Name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;               /* space between input and button */
+    width: 100%;
+    margin: 25px 0;
+    padding: 0 15px;
+    flex-wrap: wrap;         /* wraps nicely on small screens */
+}
+
+.Name input[type="text"] {
+    width: 100%;
+    max-width: 320px;
+    padding: 12px 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: #4a4a4a;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid #f9a8d4;
+    border-radius: 30px;
+    outline: none;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(236, 72, 153, 0.15);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
+}
+
+.Name input[type="text"]::placeholder {
+    color: #d48aa8;
+    font-style: italic;
+    opacity: 1;
+}
+
+.Name input[type="text"]:focus {
+    border-color: #db2777;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.2);
+    transform: translateY(-1px);
+}
+
+.Name button {
+    background-color: #ec4899;
+    color: #ffffff;
+    border: none;
+    padding: 12px 26px;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(236, 72, 153, 0.25);
+    transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.Name button:hover {
+    background-color: #db2777;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(236, 72, 153, 0.35);
+}
+
+.Name button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(236, 72, 153, 0.25);
+}

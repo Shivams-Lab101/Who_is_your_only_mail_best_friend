@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 50px 20px;
+    background-image: url("assats/bg2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* ===== Images side by side ===== */
+.img {
+    display: flex;
+    flex-direction: row;          /* side by side */
+    justify-content: center;
+    align-items: center;
+    gap: 20px;                    /* space between the two cats */
+    flex-wrap: wrap;              /* stacks on very small screens */
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.img img {
+    height: auto;
+    width: 200px;                 /* same size for both */
+    max-width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.img img:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.22);
+}
+
+/* ===== Heading ===== */
+h3 {
+    text-align: center;
+    font-size: 1.5em;
+    line-height: 1.5;
+    max-width: 600px;
+    color: #4a4a4a;
+    padding: 0 10px;
+}
+
+p{
+    text-align: justify;
+    font-size: 1.5em;
+    line-height: 1.5;
+    max-width: 600px;
+    color: #4a4a4a;
+    padding: 0 10px;
+}
+/* ===== Responsive tweak ===== */
+@media (max-width: 480px) {
+    body {
+        padding: 30px 15px;
+    }
+
+    .img {
+        gap: 12px;
+        padding: 10px;
+    }
+
+    .img img {
+        width: 140px;             /* smaller on phones so both fit */
+    }
+
+    h3 {
+        font-size: 1.2em;
+    }
+}
